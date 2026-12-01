@@ -13,10 +13,10 @@ const Navbar = () => {
   const [isCvOpen, setIsCvOpen] = useState(false);
 
   const driveViewUrl =
-    "";
+    "https://drive.google.com/file/d/1ND7eRXVOv0TngezGneN9ofd0AknNP4Mm/view";
 
   const driveDownloadUrl =
-    "";
+    "https://drive.google.com/uc?export=download&id=1ND7eRXVOv0TngezGneN9ofd0AknNP4Mm";
 
   const navLinks = [
     { name: "Home", href: "/" },

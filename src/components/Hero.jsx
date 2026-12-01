@@ -12,10 +12,10 @@ const Hero = () => {
   // ================= CV LINKS =================
 
   const cvViewLink =
-    "https://drive.google.com/file/d/1ND7eRXVOv0TngezGneN9ofd0AknNP4Mm/view?usp=sharin";
+    "https://drive.google.com/file/d/1htkGCp-tIdX3Hb7eW2fdm_1t_HGxNdDR/view";
 
   const cvDownloadLink =
-    "https://drive.google.com/uc?export=download&id=1ND7eRXVOv0TngezGneN9ofd0AknNP4M";
+    "https://drive.google.com/uc?export=download&id=1ND7eRXVOv0TngezGneN9ofd0AknNP4Mm";
 
   // ================= SOCIAL LINKS =================
 
